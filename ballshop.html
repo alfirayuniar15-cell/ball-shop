@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ball Shop - All in One Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=1200') no-repeat center center/cover;
+            color: white;
+            padding: 100px 0;
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* Mengubah cursor agar navigasi tab terlihat seperti link biasa */
+        .nav-link {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" onclick="showPage('beranda')"><i
+                    class="fas fa-basketball-ball text-warning me-2"></i>Ball Shop</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto" id="customTabNav">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="nav-beranda" onclick="showPage('beranda')">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="nav-tentang" onclick="showPage('tentang')">Tentang</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="nav-katalog" onclick="showPage('katalog')">Katalog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="nav-bayar" onclick="showPage('bayar')">Bayar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="nav-kontak" onclick="showPage('kontak')">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow-1">
+
+        <div id="page-beranda" class="page-content">
+            <header class="hero-section text-center">
+                <div class="container py-5">
+                    <h1 class="display-4 fw-bold">Temukan Bola Olahraga Terbaik Anda</h1>
+                    <p class="lead">Menyediakan berbagai macam jenis bola berkualitas tinggi untuk menunjang performa
+                        olahraga Anda.</p>
+                    <button onclick="showPage('katalog')" class="btn btn-warning btn-lg fw-bold mt-3">Lihat
+                        Katalog</button>
+                </div>
+            </header>
+
+            <section class="py-5 bg-light">
+                <div class="container text-center">
+                    <h2 class="fw-bold mb-4">Kenapa Memilih Ball Shop?</h2>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="p-4 bg-white rounded shadow-sm">
+                                <i class="fas fa-award fa-3x text-warning mb-3"></i>
+                                <h5>Kualitas Premium</h5>
+                                <p class="text-muted">Semua bola bersandar standar nasional dan internasional.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-4 bg-white rounded shadow-sm">
+                                <i class="fas fa-truck fa-3x text-warning mb-3"></i>
+                                <h5>Pengiriman Cepat</h5>
+                                <p class="text-muted">Layanan pengiriman aman dan cepat langsung ke rumah Anda.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-4 bg-white rounded shadow-sm">
+                                <i class="fas fa-tags fa-3x text-warning mb-3"></i>
+                                <h5>Harga Bersaing</h5>
+                                <p class="text-muted">Dapatkan penawaran harga terbaik dengan diskon menarik.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="page-tentang" class="page-content d-none">
+            <section class="container py-5 my-4">
+                <div class="row align-items-center g-5">
+                    <div class="col-md-6">
+                        <img src="https://i.pinimg.com/1200x/44/90/70/4490707a03983fb984548ab2659e2a74.jpg"
+                            class="img-fluid rounded shadow" alt="Tentang Toko Bola">
+                    </div>
+                    <div class="col-md-6"
+                        <h2 class="fw-bold mb-4">Mengenal Ball Shop</h2>
+                        <p>Ball Shop didirikan dengan satu misi utama: menyediakan alat olahraga, khususnya berbagai
+                            macam jenis bola, dengan kualitas terbaik untuk atlet amatir maupun profesional di
+                            Indonesia.</p>
+                        <p>Kami percaya bahwa dengan peralatan yang tepat dan berkualitas, performa serta semangat
+                            berolahraga akan semakin meningkat.</p>
+                        <div class="mt-4">
+                            <h5 class="fw-bold"><i class="fas fa-check-circle text-warning me-2"></i> Visi Kami</h5>
+                            <p class="text-muted">Menjadi pusat penyedia bola olahraga terlengkap dan paling terpercaya
+                                pilihan masyarakat.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="page-katalog" class="page-content d-none">
+            <section class="container py-5">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Katalog Produk Kami</h2>
+                    <p class="text-muted">Pilih produk bola berkualitas tinggi sesuai kebutuhan olahraga Anda.</p>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://i.pinimg.com/1200x/7b/32/7d/7b327d687f73e233024ad1181958270b.jpg"
+                                class="card-img-top" alt="Bola Sepak">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Bola Sepak FIFA Quality</h5>
+                                <p class="card-text text-muted flex-grow-1">Bola sepak awet untuk lapangan rumput alami
+                                    maupun sintetis.</p>
+                                <h6 class="text-danger fw-bold mb-3">Rp 350.000</h6>
+                                <button onclick="beliProduk('Bola Sepak', 350000)"
+                                    class="btn btn-warning w-100 fw-bold">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://i.pinimg.com/1200x/ce/ed/3b/ceed3b95b6a35cd2ee300e364f4ab3a0.jpg"
+                                class="card-img-top" alt="Bola Voli">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Bola Voli Pro Tournament</h5>
+                                <p class="card-text text-muted flex-grow-1">Bahan empuk, tidak sakit di tangan, standar
+                                    turnamen resmi.</p>
+                                <h6 class="text-danger fw-bold mb-3">Rp 275.000</h6>
+                                <button onclick="beliProduk('Bola Voli', 275000)"
+                                    class="btn btn-warning w-100 fw-bold">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://i.pinimg.com/1200x/98/e9/03/98e903a8338bfcbc871c62d4b5a2a1f2.jpg"
+                                class="card-img-top" alt="Bola Futsal">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Bola Futsal Low Bounce</h5>
+                                <p class="card-text text-muted flex-grow-1">Pantulan rendah disesuaikan khusus untuk
+                                    lapangan indoor.</p>
+                                <h6 class="text-danger fw-bold mb-3">Rp 240.000</h6>
+                                <button onclick="beliProduk('Bola Futsal', 240000)"
+                                    class="btn btn-warning w-100 fw-bold">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://i.pinimg.com/1200x/e9/99/96/e9999672ecf59e6ba9b1898ee1bfa185.jpg"
+                                class="card-img-top" alt="Bola Basket">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Bola Basket Rubber Outdoor</h5>
+                                <p class="card-text text-muted flex-grow-1">Grip kuat dan tahan lama meskipun digunakan
+                                    di lapangan semen.</p>
+                                <h6 class="text-danger fw-bold mb-3">Rp 195.000</h6>
+                                <button onclick="beliProduk('Bola Basket', 195000)"
+                                    class="btn btn-warning w-100 fw-bold">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://i.pinimg.com/1200x/95/0c/c2/950cc215aa9c8df0d173bea1abfca0ff.jpg"
+                                class="card-img-top" alt="Bola Bulu Tangkis">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Shuttlecock / Bulu Tangkis (Isi 12)</h5>
+                                <p class="card-text text-muted flex-grow-1">Bulu angsa pilihan, awet, dan laju bola
+                                    sangat stabil.</p>
+                                <h6 class="text-danger fw-bold mb-3">Rp 95.000</h6>
+                                <button onclick="beliProduk('Bola Bulu Tangkis', 95000)"
+                                    class="btn btn-warning w-100 fw-bold">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://i.pinimg.com/1200x/fa/de/34/fade345414a2f1150f2d3a30afcc888d.jpg"
+                                class="card-img-top" alt="Bola Kasti">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Bola Kasti Karet Premium</h5>
+                                <p class="card-text text-muted flex-grow-1">Bola kasti hijau dengan daya pantul optimal
+                                    dan awet.</p>
+                                <h6 class="text-danger fw-bold mb-3">Rp 25.000</h6>
+                                <button onclick="beliProduk('Bola Kasti', 25000)"
+                                    class="btn btn-warning w-100 fw-bold">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://i.pinimg.com/736x/4c/0a/df/4c0adfc5972b77d8cde0f88128673558.jpg"
+                                class="card-img-top" alt="Bola Bekel">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Bola Bekel Tradisional Jumbo</h5>
+                                <p class="card-text text-muted flex-grow-1">Bola bekel karet warna-warni untuk
+                                    melengkapi permainan Anda.</p>
+                                <h6 class="text-danger fw-bold mb-3">Rp 15.000</h6>
+                                <button onclick="beliProduk('Bola Bekel', 15000)"
+                                    class="btn btn-warning w-100 fw-bold">Beli Sekarang</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="page-bayar" class="page-content d-none">
+            <section class="container py-5">
+                <div class="row justify-content-center">
+                    <div class="col-md-6 bg-light p-4 rounded shadow">
+                        <h3 class="fw-bold mb-4 text-center">Form Simulasi Pembayaran</h3>
+                        <form id="paymentForm">
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Nama Produk</label>
+                                <input type="text" class="form-control" id="namaProduk" value="Pilih di katalog"
+                                    readonly>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Harga Satuan (Rp)</label>
+                                <input type="number" class="form-control" id="hargaSatuan" value="0" readonly>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Jumlah Beli</label>
+                                <input type="number" class="form-control" id="jumlah" value="1" min="1" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Metode Pembayaran</label>
+                                <select class="form-select" id="metodeBayar" required>
+                                    <option value="Transfer Bank">Transfer Bank (BCA, Mandiri, BRI)</option>
+                                    <option value="E-Wallet">E-Wallet (Dana, OVO, Gopay)</option>
+                                    <option value="COD">COD (Bayar di Tempat)</option>
+                                </select>
+                            </div>
+                            <hr>
+                            <div class="mb-4 d-flex justify-content-between align-items-center">
+                                <h5 class="fw-bold m-0">Total Bayar:</h5>
+                                <h4 class="text-danger fw-bold m-0" id="totalBayar">Rp 0</h4>
+                            </div>
+                            <button type="button" onclick="prosesBayar()"
+                                class="btn btn-warning w-100 fw-bold btn-lg">Konfirmasi Pembayaran</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="page-kontak" class="page-content d-none">
+            <section class="container py-5">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Hubungi Kami</h2>
+                    <p class="text-muted">Ada pertanyaan? Kirim pesan ke tim customer service kami.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <h4 class="fw-bold mb-3">Informasi Toko</h4>
+                        <p><i class="fas fa-map-marker-alt text-warning me-2"></i> Jl. Pemuda Olahraga No. 45, Jakarta
+                        </p>
+                        <p><i class="fas fa-phone text-warning me-2"></i> +62 812-3456-7890</p>
+                        <p><i class="fas fa-envelope text-warning me-2"></i> support@ballshop.com</p>
+                        <div class="mt-4 shadow-sm p-2 bg-white rounded">
+                            <div style="background-color: #e9ecef; height: 200px;"
+                                class="d-flex align-items-center justify-content-center rounded">
+                                <span class="text-muted"><i class="fas fa-map-marked-alt me-2"></i> Peta Lokasi Ball
+                                    Shop</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card p-4 shadow-sm">
+                            <form onsubmit="alert('Pesan Anda berhasil terkirim!'); return false;">
+                                <div class="mb-3">
+                                    <label class="form-label fw-bold">Nama Lengkap</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fw-bold">Email</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fw-bold">Pesan Anda</label>
+                                    <textarea class="form-control" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-dark w-100 fw-bold">Kirim Pesan</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-2">&copy; 2026 Ball Shop. Seluruh Hak Cipta Dilindungi.</p>
+            <div>
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // 1. Fungsi Navigasi Halaman Tanpa Reload (SPA)
+        function showPage(pageId) {
+            // Sembunyikan semua halaman
+            const pages = document.querySelectorAll('.page-content');
+            pages.forEach(page => page.classList.add('d-none'));
+
+            // Tampilkan halaman terpilih
+            document.getElementById('page-' + pageId).classList.remove('d-none');
+
+            // Reset class active di navbar
+            const navLinks = document.querySelectorAll('#customTabNav .nav-link');
+            navLinks.forEach(link => link.classList.remove('active'));
+
+            // Aktifkan tab navigasi terpilih
+            const targetNavLink = document.getElementById('nav-' + pageId);
+            if (targetNavLink) {
+                targetNavLink.classList.add('active');
+            }
+
+            // Otomatis scroll ke atas saat ganti halaman
+            window.scrollTo(0, 0);
+
+            // Tutup menu hamburger di tampilan mobile secara otomatis
+            const navbarCollapse = document.getElementById('navbarNav');
+            if (navbarCollapse.classList.contains('show')) {
+                const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+                bsCollapse.hide();
+            }
+        }
+
+        // 2. Fungsi Mengirim Data Produk ke Halaman Pembayaran
+        function beliProduk(nama, harga) {
+            document.getElementById('namaProduk').value = nama;
+            document.getElementById('hargaSatuan').value = harga;
+            document.getElementById('jumlah').value = 1; // reset kuantitas jadi 1
+
+            hitungTotal();
+            showPage('bayar'); // Alihkan tampilan langsung ke form bayar
+        }
+
+        // 3. Kalkulator Hitung Total Bayar Otomatis
+        function hitungTotal() {
+            const harga = parseInt(document.getElementById('hargaSatuan').value) || 0;
+            const jumlah = parseInt(document.getElementById('jumlah').value) || 1;
+            const total = harga * jumlah;
+            document.getElementById('totalBayar').innerText = 'Rp ' + total.toLocaleString('id-ID');
+        }
+
+        // Event listener saat jumlah beli diubah kustom
+        document.getElementById('jumlah').addEventListener('input', hitungTotal);
+
+        // 4. Alert Notifikasi Konfirmasi Pembayaran
+        function prosesBayar() {
+            const produk = document.getElementById('namaProduk').value;
+            const total = document.getElementById('totalBayar').innerText;
+            const metode = document.getElementById('metodeBayar').value;
+
+            if (produk === "Pilih di katalog") {
+                alert("Silakan pilih produk dari katalog terlebih dahulu!");
+                return;
+            }
+
+            alert(`Sukses! Simulasi pembayaran untuk ${produk} senilai ${total} via ${metode} telah berhasil.`);
+        }
+    </script>
+</body>
+
+</html>
